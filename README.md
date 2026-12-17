@@ -1,4 +1,4 @@
-# RTBase - Multithreaded Physically Based Renderer (C++)
+# Multithreaded Physically Based Renderer (C++)
 
 ![A stream of water pouring into a glass, with ice cubes on a reflective surface](Images/GlassOfWater128SPP.png)
 
